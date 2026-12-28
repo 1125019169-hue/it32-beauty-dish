@@ -1,0 +1,8 @@
+.DS_Store
+*.blend[0-9]*
+*.gcode
+*.gcode.3mf
+__pycache__/
+blender/双色导出-*/
+blender/重新导出-*/
+blender/renders/
